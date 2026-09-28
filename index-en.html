@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Seventh String — four stories by C. Dos Santos. The Song of Silence, The Note Beneath the Skin, Whispers in the Skull and Io - The Gadfly Must Stop.">
+<title>The Seventh String — C.Dos Santos</title>
+<style>
+:root{--bg:#0d0d0d;--paper:#171717;--ink:#eee;--muted:#aaa;--line:#303030;--accent:#c9b58a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 24px}
+
+/* Header using The Song of Silence cover image as background */
+header{
+  min-height:92vh;
+  display:flex;
+  align-items:center;
+  border-bottom:1px solid var(--line);
+  background: linear-gradient(to right, rgba(13, 13, 13, 0.95) 30%, rgba(13, 13, 13, 0.4) 100%), 
+              url("chant.png") center/cover no-repeat;
+}
+
+.kicker{letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font:12px/1.2 Arial,sans-serif}
+h1{font-size:clamp(48px,9vw,104px);line-height:.92;font-weight:400;margin:22px 0}
+.hero p{max-width:680px;color:#c8c8c8;font-size:20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,13,13,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;overflow:auto;white-space:nowrap;padding-top:15px;padding-bottom:15px}
+nav a{text-decoration:none;font:12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#ccc}
+nav .lang-link{margin-left:auto;border:1px solid #555;padding:5px 11px;color:var(--accent);flex:0 0 auto}
+nav .lang-link:hover{background:var(--accent);color:#000;border-color:var(--accent)}
+section{padding:100px 0;border-bottom:1px solid var(--line)}
+h2{font-size:42px;font-weight:400;margin:0 0 15px}.intro{color:var(--muted);max-width:720px;font-size:18px}
+.books{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:48px}
+.card{background:var(--paper);border:1px solid var(--line);padding:30px;min-height:390px;display:flex;flex-direction:column}
+
+/* Cover containers */
+.cover{height:380px;background:#050505;display:flex;align-items:center;justify-content:center;border:1px solid #3a3a3a;margin-bottom:28px;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;transition:transform 0.4s ease}
+.card:hover .cover img{transform:scale(1.04)}
+
+.card h3{font-size:27px;font-weight:400;margin:0 0 5px}.status{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:var(--accent)}
+.card p{color:#bbb}.btn{display:inline-block;border:1px solid #777;padding:11px 18px;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-top:auto;width:max-content;transition:background 0.3s, color 0.3s}
+.btn:hover{background:var(--accent);color:#000;border-color:var(--accent)}
+.feature{display:grid;grid-template-columns:1fr 1.35fr;gap:55px;align-items:center}
+.quote{font-size:28px;line-height:1.35;border-left:2px solid var(--accent);padding-left:28px;color:#ddd}
+.small{font:12px Arial,sans-serif;color:#888;letter-spacing:.08em}
+footer{padding:45px 0;color:#777;font:12px Arial,sans-serif}
+@media(max-width:720px){.books,.feature{grid-template-columns:1fr}section{padding:70px 0}.card{min-height:0}.cover{height:300px}header{min-height:82vh}.quote{font-size:23px}}
+</style>
+</head>
+<body>
+<header id="home">
+<div class="wrap hero">
+<div class="kicker">The Seventh String · C.Dos Santos</div>
+<h1>The Seventh<br>String</h1>
+<p>Four stories. Four doorways into a literature where sound, silence, memory and the body become places of mystery.</p>
+</div>
+</header>
+
+<nav><div class="wrap">
+<a href="#series">The series</a><a href="#books">The stories</a><a href="#author">The author</a><a href="#contact">Contact</a>
+<a class="lang-link" href="index.html">FR</a>
+</div></nav>
+
+<main>
+<section id="series">
+<div class="wrap feature">
+<div>
+<div class="kicker">The series</div>
+<h2>Listen to what remains.</h2>
+<p class="intro">The Seventh String brings together four stories: <em>The Song of Silence</em>, <em>The Note Beneath the Skin</em>, <em>Whispers in the Skull</em> and <em>Io — The Gadfly Must Stop</em>.</p>
+<p class="intro">The first volume is available on Amazon in seven languages. The second, <em>The Note Beneath the Skin</em>, is the next to be released. The other two stories will follow later.</p>
+</div>
+<div class="quote">“Sound leaves something in matter, even after it has faded.”<div class="small">— The Note Beneath the Skin</div></div>
+</div>
+</section>
+
+<section id="books">
+<div class="wrap">
+<div class="kicker">The four stories</div>
+<h2>The books</h2>
+<p class="intro">Discover the four stories of The Seventh String.</p>
+
+<div class="books">
+<article class="card">
+<div class="cover">
+  <img src="chant.png" alt="Cover of the book The Song of Silence" loading="lazy">
+</div>
+<h3>The Song of Silence</h3><div class="status">Available · Amazon · 7 languages</div>
+<p>In the Sahara, a geoacoustician detects a continuous wave that instruments pick up, but that the human ear can barely perceive. What seemed to be a natural phenomenon opens onto a much larger mystery: what if the Schumann resonances were producing an unstable harmonic — a seventh frequency, incompatible with every electromagnetic system, capable in time of disrupting life on Earth?</p>
+<a class="btn" href="https://www.amazon.ca/s?k=c.+dos+santos&crid=3ASY5I6UH2TRH&sprefix=c+dos+santos%2Caps%2C151&ref=nb_sb_noss_1" target="_blank" rel="noopener">Buy on Amazon</a>
+</article>
+
+<article class="card">
+<div class="cover">
+  <img src="peau.png" alt="Cover of the book The Note Beneath the Skin" loading="lazy">
+</div>
+<h3>The Note Beneath the Skin</h3><div class="status">Forthcoming · soon on Amazon</div>
+<p>In Venice, Luca tries to understand what remains of his mother's memory as the past fades away. A vibration, a melody and an old journal draw him into a story that spans centuries. What if the luthiers of Cremona already knew, centuries ago, what our headphones are only now trying to reproduce: that one sound can extinguish another — and that silence, at times, can be made?</p>
+<p class="small">Expected release: late 2026 / early 2027.</p>
+</article>
+
+<article class="card">
+<div class="cover">
+  <img src="crane.png" alt="Cover of the book Whispers in the Skull" loading="lazy">
+</div>
+<h3>Whispers in the Skull</h3><div class="status">Coming soon</div>
+<p>A former test pilot hears voices in his head and uncovers traces of a clandestine program tied to a technology able to act on auditory perception. The trail leads back to a project called Pandora. What if a carrier frequency could deliver a message straight into your brain — a technology developed, in truth, to control all of humankind?</p>
+</article>
+
+<article class="card">
+<div class="cover">
+  <img src="io.png" alt="Cover of the book Io - The Gadfly Must Stop" loading="lazy">
+</div>
+<h3>Io — The Gadfly Must Stop</h3><div class="status">Coming soon</div>
+<p>Imagine a bracelet tuned to the frequency of pain, able to cancel it with an opposite frequency. That is what Dr. Andrew Stich is seeking, in trying to ease his daughter's pain: a device able to translate, then erase, a signal of suffering. Years later, the idea resurfaces elsewhere — in a world where a technology born to heal can change its nature.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="author">
+<div class="wrap feature">
+<div><div class="kicker">The author</div><h2>C. Dos Santos</h2></div>
+<div><p class="intro">Author of <em>The Seventh String</em>, C. Dos Santos builds stories around what we perceive — and what escapes us. Each of the four books in the series explores, in its own way, the relationship between sound, memory, the body and what lies behind reality.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="kicker">What's next</div>
+<h2>The next story is coming.</h2>
+<p class="intro">The second volume, <em>The Note Beneath the Skin</em>, will be the next to join Amazon. Come back here to follow the series and its upcoming releases.</p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 C. Dos Santos · The Seventh String</div></footer>
+</body>
+</html>

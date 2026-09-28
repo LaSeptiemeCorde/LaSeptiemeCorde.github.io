@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="La Septième Corde — quatre récits de C. Dos Santos. Le Chant du Silence, La Note sous la Peau, Murmures dans le Crâne et Io - Le Taon doit arrêter.">
+<title>La Septième Corde — C.Dos Santos</title>
+<style>
+:root{--bg:#0d0d0d;--paper:#171717;--ink:#eee;--muted:#aaa;--line:#303030;--accent:#c9b58a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 24px}
+
+/* En-tête utilisant l'image du Chant du Silence en fond */
+header{
+  min-height:92vh;
+  display:flex;
+  align-items:center;
+  border-bottom:1px solid var(--line);
+  background: linear-gradient(to right, rgba(13, 13, 13, 0.95) 30%, rgba(13, 13, 13, 0.4) 100%), 
+              url("chant.png") center/cover no-repeat;
+}
+
+.kicker{letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font:12px/1.2 Arial,sans-serif}
+h1{font-size:clamp(48px,9vw,104px);line-height:.92;font-weight:400;margin:22px 0}
+.hero p{max-width:680px;color:#c8c8c8;font-size:20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,13,13,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;overflow:auto;white-space:nowrap;padding-top:15px;padding-bottom:15px}
+nav a{text-decoration:none;font:12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#ccc}
+nav .lang-link{margin-left:auto;border:1px solid #555;padding:5px 11px;color:var(--accent);flex:0 0 auto}
+nav .lang-link:hover{background:var(--accent);color:#000;border-color:var(--accent)}
+section{padding:100px 0;border-bottom:1px solid var(--line)}
+h2{font-size:42px;font-weight:400;margin:0 0 15px}.intro{color:var(--muted);max-width:720px;font-size:18px}
+.books{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:48px}
+.card{background:var(--paper);border:1px solid var(--line);padding:30px;min-height:390px;display:flex;flex-direction:column}
+
+/* Style des conteneurs de couverture */
+.cover{height:380px;background:#050505;display:flex;align-items:center;justify-content:center;border:1px solid #3a3a3a;margin-bottom:28px;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;transition:transform 0.4s ease}
+.card:hover .cover img{transform:scale(1.04)}
+
+.card h3{font-size:27px;font-weight:400;margin:0 0 5px}.status{font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.14em;color:var(--accent)}
+.card p{color:#bbb}.btn{display:inline-block;border:1px solid #777;padding:11px 18px;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-top:auto;width:max-content;transition:background 0.3s, color 0.3s}
+.btn:hover{background:var(--accent);color:#000;border-color:var(--accent)}
+.feature{display:grid;grid-template-columns:1fr 1.35fr;gap:55px;align-items:center}
+.quote{font-size:28px;line-height:1.35;border-left:2px solid var(--accent);padding-left:28px;color:#ddd}
+.small{font:12px Arial,sans-serif;color:#888;letter-spacing:.08em}
+footer{padding:45px 0;color:#777;font:12px Arial,sans-serif}
+@media(max-width:720px){.books,.feature{grid-template-columns:1fr}section{padding:70px 0}.card{min-height:0}.cover{height:300px}header{min-height:82vh}.quote{font-size:23px}}
+</style>
+</head>
+<body>
+<header id="accueil">
+<div class="wrap hero">
+<div class="kicker">La Septième Corde · C.Dos Santos</div>
+<h1>La Septième<br>Corde</h1>
+<p>Quatre récits. Quatre portes d'entrée vers une littérature où le son, le silence, la mémoire et le corps deviennent des lieux de mystère.</p>
+</div>
+</header>
+
+<nav><div class="wrap">
+<a href="#serie">La série</a><a href="#livres">Les récits</a><a href="#auteur">L'auteur</a><a href="#contact">Contact</a>
+<a class="lang-link" href="index-en.html">EN</a>
+</div></nav>
+
+<main>
+<section id="serie">
+<div class="wrap feature">
+<div>
+<div class="kicker">La série</div>
+<h2>Écouter ce qui reste.</h2>
+<p class="intro">La Septième Corde rassemble quatre récits : <em>Le Chant du Silence</em>, <em>La Note sous la Peau</em>, <em>Murmures dans le Crâne</em> et <em>Io — Le Taon doit arrêter</em>.</p>
+<p class="intro">Le premier volume est disponible sur Amazon en sept langues. Le deuxième, <em>La Note sous la Peau</em>, est le prochain à paraître. Les deux autres récits suivront ultérieurement.</p>
+</div>
+<div class="quote">« Le son laisse quelque chose dans la matière, même après s'être éteint. »<div class="small">— La Note sous la Peau</div></div>
+</div>
+</section>
+
+<section id="livres">
+<div class="wrap">
+<div class="kicker">Les quatre récits</div>
+<h2>Les livres</h2>
+<p class="intro">Découvrez les quatre récits de La Septième Corde.</p>
+
+<div class="books">
+<article class="card">
+<div class="cover">
+  <img src="chant.png" alt="Couverture du livre Le Chant du Silence" loading="lazy">
+</div>
+<h3>Le Chant du Silence</h3><div class="status">Disponible · Amazon · 7 langues</div>
+<p>Dans le Sahara, une géoacousticienne détecte une onde continue que les instruments captent, mais que l'oreille humaine peine à percevoir. Ce qui semblait être un phénomène naturel ouvre une énigme bien plus vaste : et si les résonances de Schumann produisaient une harmonique instable — une septième fréquence, incompatible avec tout système électromagnétique, capable à terme de perturber la vie sur Terre ?</p>
+<a class="btn" href="https://www.amazon.ca/s?k=c.+dos+santos&crid=3ASY5I6UH2TRH&sprefix=c+dos+santos%2Caps%2C151&ref=nb_sb_noss_1" target="_blank" rel="noopener">Acheter sur Amazon</a>
+</article>
+
+<article class="card">
+<div class="cover">
+  <img src="peau.png" alt="Couverture du livre La Note sous la Peau" loading="lazy">
+</div>
+<h3>La Note sous la Peau</h3><div class="status">À paraître · prochainement sur Amazon</div>
+<p>À Venise, Luca tente de comprendre ce qui reste de la mémoire de sa mère à mesure que le passé s'efface. Une vibration, une mélodie et un ancien journal l'entraînent vers une histoire qui traverse les siècles. Et si les luthiers de Crémone savaient déjà, il y a des siècles, ce que nos écouteurs modernes tentent de reproduire : qu'un son peut en éteindre un autre — et que le silence, parfois, se fabrique ?</p>
+<p class="small">Parution prévue fin 2026, début 2027.</p>
+</article>
+
+<article class="card">
+<div class="cover">
+  <img src="crane.png" alt="Couverture du livre Murmures dans le Crâne" loading="lazy">
+</div>
+<h3>Murmures dans le Crâne</h3><div class="status">À venir</div>
+<p>Un ancien pilote d'essai entend des voix dans sa tête et découvre les traces d'un programme clandestin lié à une technologie capable d'agir sur la perception auditive. Le récit remonte jusqu'à un projet nommé Pandora. Et si une fréquence porteuse permettait de livrer un message directement dans votre cerveau — une technologie développée, en réalité, pour contrôler l'ensemble des êtres humains ?</p>
+</article>
+
+<article class="card">
+<div class="cover">
+  <img src="io.png" alt="Couverture du livre Io - Le Taon doit arrêter" loading="lazy">
+</div>
+<h3>Io — Le Taon doit arrêter</h3><div class="status">À venir</div>
+<p>Imaginez un bracelet accordé à la fréquence de la douleur, capable de l'annuler par une fréquence opposée. C'est ce que cherche le Dr Andrew Stich, en tentant de soulager la douleur de sa fille : un dispositif capable de traduire, puis d'effacer, un signal de souffrance. Des années plus tard, l'idée réapparaît ailleurs — dans un monde où une technologie née pour soigner peut changer de nature.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="auteur">
+<div class="wrap feature">
+<div><div class="kicker">L'auteur</div><h2>C. Dos Santos</h2></div>
+<div><p class="intro">Auteur de <em>La Septième Corde</em>, C. Dos Santos construit des récits autour de ce que nous percevons — et de ce qui nous échappe. Les quatre livres de la série explorent chacun, à leur manière, le rapport entre le son, la mémoire, le corps et ce qui se cache derrière le réel.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="kicker">La suite</div>
+<h2>Le prochain récit arrive.</h2>
+<p class="intro">Le deuxième volume, <em>La Note sous la Peau</em>, sera le prochain à rejoindre Amazon. Revenez ici pour suivre la série et ses prochaines parutions.</p>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 C. Dos Santos · La Septième Corde</div></footer>
+</body>
+</html>
